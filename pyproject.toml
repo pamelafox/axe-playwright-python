@@ -5,7 +5,8 @@ version = "0.1.10"
 authors = [{name = "Pamela Fox", "email" = "pamela.fox@gmail.com"}]
 requires-python = ">=3.11"
 readme = "README.md"
-license = {file = "LICENSE"}
+license = "MIT AND MPL-2.0"
+license-files = ["LICENSE"]
 dependencies = [
     "playwright >= 1.36.0"
     ]
@@ -43,7 +44,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["flit_core >=3.2,<4"]
+requires = ["flit_core >=3.12,<4"]
 build-backend = "flit_core.buildapi"
 
 [tool.flit.module]
